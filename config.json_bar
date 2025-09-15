@@ -1,0 +1,22 @@
+{
+	"Name":"DataTransfer",
+	"Version":"v1.0.0.1_20240725",
+	"Comments":"车型数据转发",
+	"Import":"libDataTransfer.so",
+	"data":{
+		"DataPushURL":"http://192.168.0.135:10001/RegResult",
+		"VideoPushURL": "http://192.168.0.135:10001/VideoResult",
+		"HeartPushURL":"http://192.168.0.135:10001/HeartBeat",
+		"VideoChoices": [],
+		"HeartSwitch": 0	
+	},
+	"menus":{
+		"etitle":	"DataTransfer",
+		"header":	"",
+		"icon":	"",
+		"is_header":	0,
+		"path":	"/admin/setting/lib_config/DataTransfer/template",
+		"title":	"数据传输"
+	}
+}
+

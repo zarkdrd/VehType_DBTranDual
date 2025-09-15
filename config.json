@@ -1,0 +1,28 @@
+{
+	"Name": "DataTransfer",
+	"Version": "v2.0.0.0_20250528",
+	"Comments": "车型数据转发",
+	"Import": "libDataTransfer.so",
+	"data": {
+		"DataPushURL": "http://127.0.0.1:10001/RegResult",
+		"VideoPushURL": "http://127.0.0.1:10001/VideoResult",
+		"HeartPushURL": "http://127.0.0.1:10001/HeartBeat",
+		"DataPushURL2": "http://192.168.0.205:10002/RegResult",
+		"VideoPushURL2": "http://192.168.0.205:10002/VideoResult",
+		"HeartPushURL2": "http://192.168.0.205:10002/HeartBeat",
+		"VideoChoices": [],
+		"HeartSwitch": 0,
+		"VideoChoices2": [],
+		"HeartSwitch2": 0,
+		"PushSwitch": 1,
+		"PushSwitch2": 0
+	},
+	"menus": {
+		"etitle": "车道治超双地址推送",
+		"header": "",
+		"icon": "",
+		"is_header": 0,
+		"path": "/admin/setting/lib_config/DataTransfer/template",
+		"title": "数据传输"
+	}
+}

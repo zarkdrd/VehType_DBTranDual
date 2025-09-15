@@ -1,0 +1,9 @@
+testvideodata.mp4
+objs/
+.vscode/
+ArtcLib.tar.gz
+DataTransfer/
+Tmp/
+include/Poco_*/
+ArtcLib_*/
+libDataTransfer.so.*

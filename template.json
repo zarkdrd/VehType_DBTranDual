@@ -1,0 +1,291 @@
+{
+	"status": 200,
+	"msg": "",
+	"data": {
+		"title": "车道治超双地址推送",
+		"action": "",
+		"info": "",
+		"method": "POST",
+		"rules": [
+			{
+				"type": "divider",
+				"title": "车道设备推送配置",
+				"field": "divider"
+			},
+			{
+				"col": {
+					"span": 20
+				},
+				"effect": {},
+				"field": "PushSwitch",
+				"hidden": false,
+				"info": "",
+				"on": {},
+				"options": [
+					{
+						"label": "开",
+						"value": 1
+					},
+					{
+						"label": "关",
+						"value": 0
+					}
+				],
+				"props": {
+					"disabled": false
+				},
+				"title": "车道推送配置开关",
+				"type": "radio",
+				"url": "",
+				"value": 0
+			},
+			{
+				"col": {
+					"span": 20
+				},
+				"effect": {},
+				"field": "HeartSwitch",
+				"hidden": false,
+				"info": "",
+				"on": {},
+				"options": [
+					{
+						"label": "开",
+						"value": 1
+					},
+					{
+						"label": "关",
+						"value": 0
+					}
+				],
+				"props": {
+					"disabled": false
+				},
+				"title": "心跳推送开关",
+				"type": "radio",
+				"url": "",
+				"value": 0
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "DataPushURL",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "数据推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "VideoPushURL",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "视频推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "HeartPushURL",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "心跳推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "VideoChoices",
+				"hidden": false,
+				"info": "",
+				"options": [
+					{
+						"label": "车头视频",
+						"value": "headVideo"
+					},
+					{
+						"label": "车身视频",
+						"value": "sideVideo"
+					},
+					{
+						"label": "车尾视频",
+						"value": "tailVideo"
+					}
+				],
+				"props": {
+					"disabled": false,
+					"multiple": true
+				},
+				"title": "过车视频选择",
+				"type": "checkbox",
+				"value": []
+			},
+			{
+				"type": "divider",
+				"title": "治超设备推送配置",
+				"field": "divider"
+			},
+			{
+				"col": {
+					"span": 20
+				},
+				"effect": {},
+				"field": "PushSwitch2",
+				"hidden": false,
+				"info": "",
+				"on": {},
+				"options": [
+					{
+						"label": "开",
+						"value": 1
+					},
+					{
+						"label": "关",
+						"value": 0
+					}
+				],
+				"props": {
+					"disabled": false
+				},
+				"title": "治超推送配置开关",
+				"type": "radio",
+				"url": "",
+				"value": 0
+			},
+			{
+				"col": {
+					"span": 20
+				},
+				"effect": {},
+				"field": "HeartSwitch2",
+				"hidden": false,
+				"info": "",
+				"on": {},
+				"options": [
+					{
+						"label": "开",
+						"value": 1
+					},
+					{
+						"label": "关",
+						"value": 0
+					}
+				],
+				"props": {
+					"disabled": false
+				},
+				"title": "心跳推送开关",
+				"type": "radio",
+				"url": "",
+				"value": 0
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "DataPushURL2",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "数据推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "VideoPushURL2",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "视频推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "HeartPushURL2",
+				"hidden": false,
+				"info": "",
+				"props": {
+					"disabled": false,
+					"placeholder": "",
+					"type": "text"
+				},
+				"title": "心跳推送地址",
+				"type": "input",
+				"url": "",
+				"value": ""
+			},
+			{
+				"col": {
+					"span": 30
+				},
+				"field": "VideoChoices2",
+				"hidden": false,
+				"info": "",
+				"options": [
+					{
+						"label": "车头视频",
+						"value": "headVideo"
+					},
+					{
+						"label": "车身视频",
+						"value": "sideVideo"
+					},
+					{
+						"label": "车尾视频",
+						"value": "tailVideo"
+					}
+				],
+				"props": {
+					"disabled": false,
+					"multiple": true
+				},
+				"title": "过车视频选择",
+				"type": "checkbox",
+				"value": []
+			}
+		],
+		"status": true
+	}
+}
